@@ -1,0 +1,8 @@
+secrets.h
+.env
+.env.*
+*.kicad_prl
+*.kicad_sch-bak
+*-backups/
+.DS_Store
+Thumbs.db
